@@ -58,7 +58,7 @@
 ## 目录
 
 ```
-design-golden-ui/
+DesignGoldenUI/
 ├── SKILL.md                       # skill 正文（安装到 ~/.dsh/skills/design-golden-ui/SKILL.md）
 ├── README.md
 ├── references/
@@ -123,7 +123,9 @@ const { goldenGeometry } = require('./scripts/golden_geometry.cjs');   // Electr
 ## 安装到 DSH
 
 ```bash
-cp -r design-golden-ui ~/.dsh/skills/
+cp -r DesignGoldenUI/SKILL.md DesignGoldenUI/README.md \
+      DesignGoldenUI/scripts DesignGoldenUI/references \
+      ~/.dsh/skills/design-golden-ui/
 ```
 
 装好后新会话的 skill 目录会列出 `design-golden-ui`；说"给这个软件/游戏定默认窗口尺寸"就会命中。
